@@ -28,6 +28,7 @@ For an architectural layer diagram, acronym disambiguation (including the three 
 - [AGNTCY](https://github.com/agntcy) - Linux Foundation open-source collective building Internet of Agents infrastructure across schemas, messaging, directories, and decentralized identity.
 - [Eclipse LMOS](https://github.com/eclipse-lmos) - Eclipse Foundation project developing open multi-agent platform standards and enterprise runtime specifications.
 - [IETF WIMSE Working Group](https://datatracker.ietf.org/wg/wimse/about) - Internet Engineering Task Force working group standardizing workload identity and token propagation across multi-system environments.
+- [Interoperable Context](https://interoperable-context.org/letter) - Cross-industry working group and open letter committing to portable, interoperable agent context standards building on MCP, AGENTS.md, Agent Skills, and Agent Plugins.
 - [NIST CAISI](https://www.nist.gov/caissi) - National Institute of Standards and Technology initiative advancing AI agent standards, identity alignment, and security evaluations.
 - [W3C AI Agent Protocol Community Group](https://www.w3.org/community/agentprotocol) - World Wide Web Consortium community group incubating web-native agent discovery, identity, and communication specifications.
 
@@ -41,6 +42,7 @@ For an architectural layer diagram, acronym disambiguation (including the three 
 - [ANP (Agent Network Protocol)](https://github.com/agent-network-protocol/AgentNetworkProtocol) - Decentralized open-web agent communication standard built on W3C DIDs (`did:wba`) and JSON-LD, with multi-language [SDKs](https://github.com/agent-network-protocol/anp) and [W3C CG specs](https://github.com/w3c-cg/ai-agent-protocol).
 - [Coral Protocol](https://github.com/Coral-Protocol/coral-server) - Open multi-agent coordination server and policy execution rails, alongside the [Coral execution gateway](https://github.com/withcoral/coral).
 - [Eclipse LMOS ARC](https://github.com/eclipse-lmos/arc) - Agent runtime and protocol framework under Eclipse LMOS with a Kubernetes [multi-agent reference setup](https://github.com/eclipse-lmos/lmos-demo).
+- [Personal Agent Protocol (Poppy)](https://personalagentprotocol.org) - Open protocol enabling personal agents to discover participating companies, sign users in with scoped permissions, and act across APIs, web pages, and company agents, backed by its [GitHub specification](https://github.com/personal-agent-protocol/personal-agent-protocol).
 - [SLIM (Secure Low-Latency Interactive Messaging)](https://github.com/agntcy/slim) - High-performance AGNTCY data plane carrying A2A, MCP, and group agent messages, backed by the [SLIM specification](https://github.com/agntcy/slim-spec), [language bindings](https://github.com/agntcy/slim-bindings), and [OpenTelemetry integration](https://github.com/agntcy/slim-otel).
 - [uAgents](https://github.com/fetchai/uAgents) - Lightweight Python framework by Fetch.ai for building decentralized, interoperable agent microservices.
 
@@ -70,6 +72,7 @@ For an architectural layer diagram, acronym disambiguation (including the three 
 - [MCPB (MCP Bundles)](https://github.com/modelcontextprotocol/mcpb) - Single-click `.mcpb` archive specification (formerly Desktop Extensions / DXT) for distributing local MCP servers with a `manifest.json`.
 - [OASF (Open Agentic Schema Framework)](https://github.com/agntcy/oasf) - AGNTCY attribute-based taxonomy and schema standard describing agent skills, domains, and metadata, with [OASF Server](https://github.com/agntcy/oasf-server) and [OASF SDK](https://github.com/agntcy/oasf-sdk).
 - [Open Agent Spec](https://github.com/oracle/agent-spec) - Declarative JSON/YAML specification by Oracle for defining portable agents and workflows decoupled from runtime frameworks.
+- [Open Memory Protocol (OMP)](https://openmemoryprotocol.org) - Lightweight open protocol co-convened with Mozilla and IBM for moving and sharing AI-agent memory across harnesses and memory stores, maintained in its [GitHub repository](https://github.com/The-AI-Disclosures-Project/Open-Memory-Protocol).
 
 ## Identity, Discovery, and Registries
 

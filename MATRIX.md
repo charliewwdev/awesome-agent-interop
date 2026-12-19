@@ -8,9 +8,9 @@ This companion document provides architectural context for [README.md](README.md
 flowchart TD
     L6["Layer 6: Commerce, Payments & Edge Trust (AP2, ACP-Commerce, UCP, x402, MPP, TAP)"]
     L3["Layer 3: Agent-to-User & Editor Interfaces (AG-UI, A2UI, MCP Apps, ACP-Client, Open Responses)"]
-    L1["Layer 1: Agent-to-Agent Communication (A2A, ANP, SLIM, Coral, LMOS, Agora, AITP)"]
+    L1["Layer 1: Agent-to-Agent Communication (A2A, ANP, SLIM, Coral, LMOS, Agora, AITP, Poppy)"]
     L2["Layer 2: Agent-to-Tool, Data & Web (MCP, WebMCP, UTCP, NLWeb, llms.txt)"]
-    L4["Layer 4: Packaging, Skills & Portable State (AGENTS.md, SKILL.md, MCPB, OASF, Agent Spec, .af)"]
+    L4["Layer 4: Packaging, Skills & Portable State (AGENTS.md, SKILL.md, MCPB, OASF, Agent Spec, .af, OMP)"]
     L5["Layer 5: Identity, Discovery & Registries (Agent Card, MCP Registry, AGNTCY Dir, ANS, NANDA, ERC-8004, SPIFFE)"]
     L7["Layer 7: Gateways, Control Planes & Sandboxes (agentgateway, ContextForge, Hybro, kagent, ToolHive, OpenSandbox)"]
     L8["Cross-Cutting: Observability, Conformance & Security (OTel GenAI, A2A TCK, MCP Inspector, OWASP Agentic)"]
@@ -50,6 +50,8 @@ Several active specifications share acronyms—most notably **ACP**. Use this ta
 | **ACP (Client)** | IDE-to-Coding-Agent | JSON-RPC (stdio, HTTP/WS) | ACP Registry | Agent Client Protocol |
 | **UTCP** | Direct Tool Invocation | Native HTTP, gRPC, WS, CLI | UTCP manual / manifest | UTCP |
 | **WebMCP** | Browser Page-to-Agent | Browser JS (`navigator.modelContext`) | Page origin / browser session | W3C WebML CG |
+| **OMP** | Portable Agent Memory | Lightweight memory interchange format | Cross-harness memory transport | Open Memory Protocol (Mozilla, IBM et al.) |
+| **Personal Agent Protocol (Poppy)** | Personal Agent-to-Company | HTTPS / APIs, web pages, company agents | Company discovery and scoped user sign-in | Personal Agent Protocol |
 | **AP2** | Payment Authorization | Signed mandates (Checkout / Payment) | Cryptographic user consent proofs | FIDO Alliance |
 | **x402 / MPP** | Machine Micropayments | HTTP `402 Payment Required` | Per-request settlement receipts | Coinbase / Stripe & Tempo |
 
