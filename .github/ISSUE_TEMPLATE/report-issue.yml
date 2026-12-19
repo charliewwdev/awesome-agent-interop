@@ -1,0 +1,30 @@
+name: Report broken, archived, or merged link
+description: Report a dead URL, renamed repository, archived protocol, or inaccurate MATRIX.md cell.
+title: "[Maintenance]: "
+labels: ["maintenance"]
+body:
+  - type: input
+    id: entry
+    attributes:
+      label: Affected Entry or Link
+      placeholder: https://github.com/org/repo
+    validations:
+      required: true
+  - type: dropdown
+    id: issue_type
+    attributes:
+      label: Issue Type
+      options:
+        - Broken or 404 URL
+        - Redirected or renamed repository
+        - Protocol archived or merged into another standard
+        - Outdated or inaccurate MATRIX.md entry
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Details and Source Link
+      description: Include the canonical replacement URL, merge announcement, or documentation link.
+    validations:
+      required: true

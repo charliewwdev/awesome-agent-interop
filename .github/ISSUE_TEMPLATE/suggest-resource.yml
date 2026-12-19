@@ -1,0 +1,48 @@
+name: Suggest a resource
+description: Propose a protocol, standard, registry, gateway, bridge, framework, or paper for awesome-agent-interop.
+title: "[Suggestion]: "
+labels: ["suggestion"]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: Project or Protocol Name
+      placeholder: Example Protocol
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Canonical URL
+      placeholder: https://github.com/org/repo
+    validations:
+      required: true
+  - type: dropdown
+    id: section
+    attributes:
+      label: Target Section
+      options:
+        - Standards Bodies and Foundations
+        - Agent-to-Agent Communication Protocols
+        - Tool, Data, and Web Context Protocols
+        - User Interface and Editor Protocols
+        - Packaging, Skills, and Portable State
+        - Identity, Discovery, and Registries
+        - Commerce, Payments, and Edge Trust
+        - Gateways, Control Planes, and Sandboxes
+        - Protocol Bridges and Adapters
+        - Interoperable Agent Frameworks
+        - Conformance, Testing, and Observability
+        - Security Standards and Auditing
+        - Papers and Surveys
+        - Related Awesome Lists
+        - Historical and Merged Protocols
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: Why does it belong in awesome-agent-interop?
+      description: Explain the open specification, bridge, gateway, or interop standard it provides.
+    validations:
+      required: true
